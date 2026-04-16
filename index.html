@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en" >
+<head>
+<meta charset="UTF-8">
+<title>随机密码生成器</title>
+
+<!--图标库-->
+<link rel='stylesheet' href='css/font-awesome.min.css'>
+
+<!--字体库-->
+<!--<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Montserrat&amp;display=swap'>-->
+
+<!--主要样式-->
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="top-links">
+	<a href="https://www.937788.xyz" target="_blank" rel="noopener">忆痕·发布页</a>
+	<a href="https://github.com/a937750307" target="_blank" rel="noopener">Github</a>
+</div>
+
+	<div class="container scale-200">
+	<h2 class="title">随机密码生成器</h2>
+	<div class="result">
+		<div class="result__title field-title">生成的密码</div>
+		<div class="result__info right">点击复制</div>
+		<div class="result__info left">复制</div>
+		<div class="result__viewbox" id="result">点击生成</div>
+	</div>
+	<div class="length range__slider" data-min="6" data-max="32">
+		<div class="length__title field-title" data-length='0'>当前长度：</div>
+		<input id="slider" type="range" min="6" max="32" value="16" />
+	</div>
+
+	<div class="settings">
+		<div class="setting">
+			<input type="checkbox" id="uppercase" checked />
+			<label for="uppercase">包含大写</label>
+		</div>
+		<div class="setting">
+			<input type="checkbox" id="lowercase" checked />
+			<label for="lowercase">包含小写</label>
+		</div>
+		<div class="setting">
+			<input type="checkbox" id="number" checked />
+			<label for="number">包括数字</label>
+		</div>
+		<div class="setting">
+			<input type="checkbox" id="symbol" />
+			<label for="symbol">包括符号</label>
+		</div>
+	</div>
+</div>
+
+<script  src="js/script.js"></script>
+<!-- 页脚备案信息 -->
+<footer class="site-footer">
+	<div class="beian-row">
+		<span class="notice red">本站内容仅供学习和交流，非商业用途</span>
+		<a class="beian-link" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">浙ICP备2025187466号</a>
+		<a class="beian-link" href="https://www.beian.gov.cn/portal/registerSystemInfo?recordcode=33030402001483" target="_blank" rel="noopener">
+			<img class="beian-icon" src="https://www.937788.xyz/gonganbeian.png" alt="公安备案">浙公网安备33030402001483号
+		</a>
+	</div>
+</footer>
+</body>
+</html>
